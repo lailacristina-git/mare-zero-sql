@@ -36,3 +36,8 @@ Projeto educacional idealizado por Laila Cristina Ferreira de Morais, graduanda 
 - Estudar o código e aprimorar as validações.
 - Adicionar desafios de JOIN e GROUP BY.
 - Desenvolver testes automatizados.
+
+
+## 🔎 Capítulo 2 — Detetive de Dados
+
+[Jogar Detetive de Dados](https://lailacristina-git.github.io/mare-zero-sql/detetive.html) · 14 missões, com DISTINCT, LIKE, BETWEEN, IN, AVG, MAX, MIN e revisão dos comandos do primeiro jogo. O desafio final não oferece dicas. Para jogar offline, baixe `detetive.html`.
